@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — TuttoInCasa</title>
+  <style>
+    :root {
+      --bg: #f6f3ed;
+      --surface: #ffffff;
+      --text: #1c2420;
+      --muted: #54625a;
+      --accent: #2d6a4f;
+      --border: #e2ddd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 24px rgba(28, 36, 32, 0.06);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      color: var(--accent);
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    .meta {
+      background: #f1f6f3;
+      border: 1px solid #d7e5dd;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .meta strong { color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 36px 0;
+    }
+    .note {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Informativa sulla Privacy — TuttoInCasa</h1>
+    <div class="meta">
+      <div><strong>Ultimo aggiornamento:</strong> 29 dicembre 2026</div>
+      <div><strong>Applicazione:</strong> TuttoInCasa (<code>com.pirlettapietro.tuttoincasa</code>)</div>
+      <div><strong>Sviluppatore / Titolare:</strong> Pirletta Pietro</div>
+      <div><strong>Contatto email:</strong> <code>pirlettapietro@gmail.com</code></div>
+      <div><strong>Strumento di sviluppo:</strong> Realizzata con il supporto di <strong>Google Antigravity</strong> <em>(solo in fase di sviluppo del codice; nessun componente di Antigravity è presente nell'app in esecuzione né riceve dati dagli utenti).</em></div>
+    </div>
+
+    <h2>1. Principio generale: i tuoi dati restano sul tuo telefono</h2>
+    <p><strong>TuttoInCasa</strong> è progettata per funzionare <strong>interamente in locale (offline)</strong> sul dispositivo dell'utente.</p>
+    <ul>
+      <li><strong>Nessun account richiesto:</strong> non è necessario registrarsi né effettuare il login.</li>
+      <li><strong>Nessun server dello sviluppatore:</strong> non raccoglie, non trasmette, non conserva su server, non vende e non condivide con terze parti i tuoi dati personali.</li>
+      <li><strong>Nessuna pubblicità e nessun tracciamento:</strong> l'app non contiene banner pubblicitari, SDK di profilazione o sistemi di analisi comportamentale.</li>
+    </ul>
+
+    <h2>2. Quali dati salva l'app (solo in locale)</h2>
+    <p>Tutti i contenuti inseriti volontariamente dall'utente vengono salvati esclusivamente nella memoria locale del dispositivo:</p>
+    <ul>
+      <li>elenco di prodotti alimentari, oggetti, categorie personalizzate, quantità, scorte minime, posizioni, note e date di scadenza;</li>
+      <li>lista della spesa (comune e privata) e relativi promemoria;</li>
+      <li>ricette personalizzate create dall'utente, vocabolario locale per gli scontrini e memoria locale dei codici a barre associati ai prodotti;</li>
+      <li>preferenze dell'app (lingua, tema grafico, orari e anticipi delle notifiche);</li>
+      <li>eventuali foto facoltative associate agli elementi o alle ricette, salvate nella cartella privata dell'app sul dispositivo.</li>
+    </ul>
+    <p>Lo sviluppatore non ha mai accesso a questi dati.</p>
+
+    <h2>3. Permessi del dispositivo e finalità</h2>
+    <p>L'app richiede solo i permessi strettamente necessari alle funzioni attivate dall'utente, tutti <strong>facoltativi</strong>:</p>
+    <ul>
+      <li><strong>Fotocamera (<code>CAMERA</code>):</strong> utilizzata solo quando l'utente sceglie di scattare una foto da allegare a un prodotto/oggetto oppure di inquadrare uno scontrino, una data di scadenza sulla confezione o un codice a barre (EAN, UPC, GS1/DataMatrix).</li>
+      <li><strong>Selezione foto / Galleria (Photo Picker di sistema):</strong> utilizzata solo quando l'utente sceglie manualmente un'immagine dal dispositivo per un elemento o per la scansione di uno scontrino. L'app accede unicamente alle singole immagini selezionate dall'utente.</li>
+      <li><strong>Notifiche locali (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code>):</strong> utilizzate esclusivamente per inviare promemoria locali sul telefono (scadenze dei prodotti e avvisi della lista della spesa) e ripristinare le notifiche programmate dopo il riavvio del dispositivo. Non viene usato alcun servizio push remoto.</li>
+      <li><strong>Microfono e riconoscimento vocale (<code>RECORD_AUDIO</code> su Android; Microfono e Riconoscimento vocale su iOS):</strong> utilizzati esclusivamente quando l'utente avvia volontariamente il comando vocale per aggiungere, scaricare o rimuovere prodotti nell'inventario di casa o nelle liste della spesa. L'app non registra né salva file audio.</li>
+    </ul>
+
+    <h2>4. Scansione scontrini, date di scadenza (OCR) e codici a barre</h2>
+    <p>La funzione di riconoscimento del testo (OCR) su scontrini e confezioni e la lettura dei codici a barre (EAN, UPC, GS1/DataMatrix) vengono eseguite <strong>direttamente sul dispositivo</strong> (mediante Google ML Kit su Android e i moduli nativi su iOS). Le immagini e i codici scansionati non vengono inviati ad alcun server dello sviluppatore né a database esterni di terze parti: l'associazione tra codice a barre e prodotto resta esclusivamente nella memoria locale del telefono.</p>
+    <p class="note"><em>Nota tecnica:</em> su Android, Google Play Services può gestire automaticamente la fornitura o l'aggiornamento dei moduli di riconoscimento testo e codici a barre di sistema secondo le condizioni e l'informativa sulla privacy di Google.</p>
+
+    <h2>5. Comandi vocali (Riconoscimento del parlato)</h2>
+    <p>Quando l'utente utilizza la funzione facoltativa di comando vocale, TuttoInCasa richiama il motore di riconoscimento vocale nativo del sistema operativo (<code>SpeechRecognizer</code> su Android, <code>SFSpeechRecognizer</code> su iOS) al solo scopo di trascrivere la frase pronunciata in testo. L'analisi della frase (identificazione di prodotti, quantità, liste e scadenze) avviene <strong>interamente in locale</strong> sul dispositivo. L'app non registra, non memorizza e non invia audio ad alcun server dello sviluppatore.</p>
+    <p class="note"><em>Nota tecnica:</em> a seconda del dispositivo e della disponibilità del pacchetto lingua offline, il servizio di riconoscimento vocale di sistema (fornito da Google su Android o da Apple su iOS) può elaborare l'audio secondo le condizioni e l'informativa sulla privacy del rispettivo fornitore del sistema operativo.</p>
+
+    <h2>6. Backup ed esportazione manuale</h2>
+    <p>L'app consente di esportare i propri dati in un file <code>.json</code> e di condividerlo o salvarlo tramite il menu di sistema del dispositivo, oppure di importare un file di backup scelto manualmente. Il file viene generato solo su iniziativa dell'utente e la sua conservazione o condivisione dipende esclusivamente dalla scelta dell'utente.</p>
+
+    <h2>7. Link a siti esterni (Ricette)</h2>
+    <p>Nella sezione Ricette, l'utente può aprire facoltativamente ricerche di ricette su siti web esterni (come GialloZafferano, Fatto in Casa da Benedetta o Google) tramite il browser del dispositivo. I siti in allegato sono stati messi a discrezione dello sviluppatore (Pietro) poiché reputati utili nel buio periodo da fuorisede. I link aprono semplicemente le normali pagine pubbliche di ricerca nel browser del dispositivo; TuttoInCasa non è affiliata, sponsorizzata né approvata da GialloZafferano, Fatto in Casa da Benedetta o Google. Aprendo tali link, l'utente esce da TuttoInCasa e la navigazione è regolata dalle informative sulla privacy dei rispettivi siti terzi.</p>
+
+    <h2>8. Minori</h2>
+    <p>TuttoInCasa non raccoglie dati personali da alcun utente, inclusi i minori di 13 anni (o età equivalente prevista dalla normativa applicabile).</p>
+
+    <h2>9. Conservazione ed eliminazione dei dati</h2>
+    <p>Poiché tutti i dati risiedono unicamente sul dispositivo dell'utente, quest'ultimo mantiene il controllo completo: può modificare o eliminare singoli elementi in qualsiasi momento dall'app, oppure rimuovere tutti i dati cancellando lo spazio di archiviazione dell'app dalle impostazioni di Android o disinstallando l'app.</p>
+
+    <h2>10. Aggiornamenti dell'informativa e contatti</h2>
+    <p>Questa informativa potrà essere aggiornata qualora vengano introdotte nuove funzionalità. Eventuali modifiche saranno pubblicate su questa pagina con la nuova data di aggiornamento.</p>
+    <p>Per domande o richieste relative alla privacy, scrivi a: <strong><code>pirlettapietro@gmail.com</code></strong>.</p>
+
+    <hr />
+
+    <h1>Privacy Policy (English)</h1>
+    <div class="meta">
+      <div><strong>Last updated:</strong> December 29, 2026</div>
+      <div><strong>App:</strong> TuttoInCasa (<code>com.pirlettapietro.tuttoincasa</code>)</div>
+      <div><strong>Developer:</strong> Pirletta Pietro</div>
+      <div><strong>Contact:</strong> <code>pirlettapietro@gmail.com</code></div>
+      <div><strong>Development note:</strong> Built with the assistance of <strong>Google Antigravity</strong> <em>(used solely during software development; not embedded in the running app and receives no user data).</em></div>
+    </div>
+    <ul>
+      <li><strong>Local-only storage:</strong> TuttoInCasa works offline and stores all user data (items, custom categories, expiry dates, shopping lists, custom recipes, local receipt/barcode memory, preferences, and optional photos) strictly on the user's device. No account is required, and the developer does not collect, transmit, sell, or share any personal data.</li>
+      <li><strong>No ads or tracking:</strong> The app contains no advertisements, analytics, or third-party tracking SDKs.</li>
+      <li><strong>Optional permissions:</strong> Camera and the system Photo Picker are used only when the user chooses to attach a photo or scan a receipt, expiry date, or barcode (EAN/UPC/GS1). Microphone and speech recognition (<code>RECORD_AUDIO</code> on Android; Microphone/Speech Recognition on iOS) are used only when the user actively starts a voice command to add or remove items; no audio is recorded or saved by the app. Local notification permissions are used solely to schedule on-device expiry and shopping reminders.</li>
+      <li><strong>On-device OCR, barcode scanning &amp; voice commands:</strong> Receipt/expiry-date text recognition and barcode scanning run locally on the device via Google ML Kit on Android and native iOS frameworks (no external product lookup APIs are called; on Android, Google Play Services may manage on-device ML Kit modules under Google's privacy policy). Voice commands use the operating system's built-in speech recognizer to transcribe speech and parse commands entirely locally on the device (depending on device settings and installed offline language packs, the OS speech service — Google on Android or Apple on iOS — may process speech under its own privacy policy).</li>
+      <li><strong>Manual backup &amp; external links:</strong> Users may manually export/import local JSON backups and optionally open external recipe search links in their browser, where third-party privacy policies apply.</li>
+      <li><strong>Data deletion:</strong> Users can edit or delete data directly in the app or remove all data at any time by clearing app storage or uninstalling the app.</li>
+    </ul>
+    <p>For any privacy questions, contact <strong><code>pirlettapietro@gmail.com</code></strong>.</p>
+  </main>
+</body>
+</html>
